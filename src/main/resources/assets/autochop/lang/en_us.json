@@ -1,0 +1,6 @@
+{
+  "key.category.autochop.main": "AutoChop",
+  "key.autochop.toggle": "Start / Stop AutoChop",
+  "key.autochop.gui": "Buka menu AutoChop",
+  "key.autochop.panic": "PANIC (stop all)"
+}
